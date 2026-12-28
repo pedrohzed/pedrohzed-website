@@ -42,7 +42,7 @@ body {
     text-decoration: none;
 }
 
-.nav-actions a:visited {
+.nav-actions a:any-link a:visited {
     color: #fff;
 }
 

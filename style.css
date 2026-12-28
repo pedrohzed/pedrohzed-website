@@ -15,6 +15,7 @@ body {
 }
 
 .header {
+    width: 100%;
     display: flex;
     background-color: #1f1e1e;
     width: 100%;

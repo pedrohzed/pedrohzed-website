@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Cobra sobre microchip">
+  <defs>
+    
+    <linearGradient id="snakeRedYellow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E60000" />
+      <stop offset="45%" stop-color="#FF3B00" />
+      <stop offset="80%" stop-color="#FF9900" />
+      <stop offset="100%" stop-color="#FFE600" />
+    </linearGradient>
+
+    
+    <linearGradient id="coilGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CC0000" />
+      <stop offset="40%" stop-color="#FF2200" />
+      <stop offset="85%" stop-color="#FF8800" />
+      <stop offset="100%" stop-color="#FFD000" />
+    </linearGradient>
+
+    
+    <linearGradient id="bellyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFA600" />
+      <stop offset="55%" stop-color="#FFD800" />
+      <stop offset="100%" stop-color="#FFF020" />
+    </linearGradient>
+
+    
+    <linearGradient id="neckSideGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CC0000" />
+      <stop offset="55%" stop-color="#FF2A00" />
+      <stop offset="100%" stop-color="#FF9900" />
+    </linearGradient>
+
+    
+    <linearGradient id="bezelLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D8D8D8" />
+      <stop offset="50%" stop-color="#7A7A7A" />
+      <stop offset="100%" stop-color="#1E1E1E" />
+    </linearGradient>
+    <linearGradient id="bezelRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C8C8C8" />
+      <stop offset="55%" stop-color="#6E6E6E" />
+      <stop offset="100%" stop-color="#181818" />
+    </linearGradient>
+
+    
+    <linearGradient id="pinFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B8B8B8" />
+      <stop offset="45%" stop-color="#666666" />
+      <stop offset="100%" stop-color="#111111" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <linearGradient id="chipTopGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141414" />
+      <stop offset="100%" stop-color="#050505" />
+    </linearGradient>
+
+    
+    <clipPath id="chipClip">
+      <polygon points="14,382 256,466 498,378 256,310" />
+    </clipPath>
+  </defs>
+
+  
+  <g id="microchip">
+    
+    <g fill="none" stroke="url(#pinFade)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 52 414 L 35 424 L 35 446" />
+      <path d="M 65 419 L 48 429 L 48 451" />
+      <path d="M 78 424 L 61 434 L 61 456" />
+      <path d="M 91 429 L 74 439 L 74 461" />
+      <path d="M 104 434 L 87 444 L 87 466" />
+      <path d="M 117 439 L 100 449 L 100 471" />
+      <path d="M 130 444 L 113 454 L 113 476" />
+      <path d="M 143 449 L 126 459 L 126 481" />
+      <path d="M 156 454 L 139 464 L 139 486" />
+      <path d="M 169 459 L 152 469 L 152 491" />
+      <path d="M 182 464 L 165 474 L 165 496" />
+      <path d="M 195 469 L 178 479 L 178 501" />
+      <path d="M 208 474 L 191 484 L 191 506" />
+      <path d="M 221 479 L 204 489 L 204 510" />
+    </g>
+
+    
+    <g fill="none" stroke="url(#pinFade)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 306 474 L 323 484 L 323 506" />
+      <path d="M 319 469 L 336 479 L 336 501" />
+      <path d="M 332 464 L 349 474 L 349 496" />
+      <path d="M 345 459 L 362 469 L 362 491" />
+      <path d="M 358 454 L 375 464 L 375 486" />
+      <path d="M 371 449 L 388 459 L 388 481" />
+      <path d="M 384 444 L 401 454 L 401 476" />
+      <path d="M 397 439 L 414 449 L 414 471" />
+      <path d="M 410 434 L 427 444 L 427 466" />
+      <path d="M 423 429 L 440 439 L 440 461" />
+      <path d="M 436 424 L 453 434 L 453 456" />
+      <path d="M 449 419 L 466 429 L 466 451" />
+      <path d="M 462 414 L 479 424 L 479 446" />
+      <path d="M 475 409 L 492 419 L 492 441" />
+    </g>
+
+    
+    <polygon points="14,382 256,466 498,378 256,310" fill="url(#chipTopGrad)" />
+
+    
+    <g clip-path="url(#chipClip)" opacity="0.32">
+      <path d="M 118 416 C 145 394, 210 392, 260 396 C 315 392, 378 396, 402 414 C 375 426, 310 426, 256 424 C 202 426, 142 424, 118 416 Z" fill="#FFB800" />
+      <path d="M 148 418 C 175 402, 225 400, 260 404 C 295 400, 345 404, 368 418" fill="none" stroke="#000000" stroke-width="6" />
+      <path d="M 192 396 L 176 424 M 256 396 L 248 428 M 316 396 L 326 424 M 360 398 L 376 420" stroke="#000000" stroke-width="7" />
+    </g>
+
+    
+    <polygon points="12,378 258,464 252,477 8,390" fill="url(#bezelLeft)" />
+    <polygon points="254,464 494,373 502,383 258,476" fill="url(#bezelRight)" />
+  </g>
+
+  
+  <g id="snake" stroke="#000000" stroke-linejoin="round" stroke-linecap="round">
+
+    
+    <path d="M 88 380 C 98 361, 118 357, 136 368 C 120 370, 102 374, 88 380 Z" fill="url(#coilGrad)" stroke-width="5" />
+
+    
+    <path d="M 206 254 C 174 226, 148 232, 151 254 C 154 270, 178 282, 200 286 Z" fill="url(#coilGrad)" stroke-width="6" />
+
+    
+    <g>
+      <path d="M 114 274 C 109 296, 134 320, 184 325 L 188 310 C 148 304, 122 290, 114 274 Z" fill="url(#bellyGrad)" stroke-width="6" />
+      <path d="M 128 292 L 124 308 M 154 306 L 151 321" stroke-width="5" />
+      <path d="M 192 282 C 142 266, 116 250, 116 270 C 116 290, 146 308, 186 315 Z" fill="url(#coilGrad)" stroke-width="6" />
+    </g>
+
+    
+    <g>
+      <path d="M 102 336 C 112 368, 152 389, 208 389 L 198 366 C 144 362, 114 350, 102 336 Z" fill="url(#bellyGrad)" stroke-width="6" />
+      <path d="M 124 356 L 118 370 M 158 366 L 153 385" stroke-width="5.5" />
+      <path d="M 186 322 C 130 318, 106 294, 98 312 C 92 336, 124 364, 192 368 Z" fill="url(#coilGrad)" stroke-width="6" />
+    </g>
+
+    
+    <path d="M 270 268 C 304 236, 344 220, 350 236 C 356 254, 326 278, 270 284 Z" fill="url(#coilGrad)" stroke-width="6" />
+
+    
+    <g>
+      <path d="M 270 314 C 324 318, 372 302, 393 274 C 394 304, 352 330, 270 330 Z" fill="url(#bellyGrad)" stroke-width="6" />
+      <path d="M 294 316 L 294 330 M 332 312 L 335 326 M 368 298 L 374 311" stroke-width="5.5" />
+      <path d="M 270 282 C 330 278, 366 240, 384 250 C 402 262, 394 288, 362 304 C 332 316, 298 318, 270 315 Z" fill="url(#coilGrad)" stroke-width="6" />
+    </g>
+
+    
+    <g>
+      <path d="M 282 366 C 336 372, 394 362, 418 334 C 420 368, 376 390, 294 388 Z" fill="url(#bellyGrad)" stroke-width="6" />
+      <path d="M 310 370 L 304 387 M 348 368 L 344 386 M 384 358 L 382 375" stroke-width="5.5" />
+      <path d="M 272 330 C 334 334, 384 314, 404 298 C 420 314, 424 336, 404 352 C 378 370, 328 372, 278 366 Z" fill="url(#coilGrad)" stroke-width="6" />
+    </g>
+
+    
+    <path d="M 234 210 C 268 202, 296 184, 306 164 C 296 208, 276 246, 272 294 C 268 334, 276 364, 286 382 C 266 378, 252 344, 252 298 C 252 256, 266 222, 250 212 Z" fill="url(#neckSideGrad)" stroke-width="6" />
+
+    
+    <path d="M 238 214 C 258 210, 262 238, 254 278 C 246 318, 252 358, 274 384 C 254 396, 214 394, 196 368 C 178 340, 180 302, 196 268 C 210 240, 224 218, 238 214 Z" fill="url(#bellyGrad)" stroke-width="7" />
+
+    
+    <g fill="none" stroke="#000000" stroke-width="5.5" stroke-linecap="round">
+      
+      <path d="M 234 218 C 236 232, 240 242, 244 248 C 246 254, 243 260, 241 264" />
+      <path d="M 242 246 C 238 252, 233 255, 228 258" />
+      <path d="M 218 236 C 224 240, 230 242, 234 242" />
+      
+      <path d="M 206 258 C 218 268, 232 272, 246 271" />
+      <path d="M 194 282 C 208 294, 226 298, 240 297" />
+      <path d="M 186 312 C 204 326, 224 330, 240 328" />
+      <path d="M 190 344 C 208 360, 232 362, 252 350" />
+      <path d="M 206 374 C 222 384, 240 384, 250 378" />
+    </g>
+
+    
+    <path d="M 228 80 C 210 92, 202 124, 206 154 C 210 182, 228 199, 250 199 C 282 199, 309 168, 309 128 C 309 106, 302 96, 294 90 C 286 106, 272 108, 262 98 C 250 106, 232 100, 228 80 Z" fill="url(#snakeRedYellow)" stroke-width="7" />
+
+    
+    <path d="M 219 164 C 215 168, 214 176, 216 180 C 219 181, 221 174, 220 165 Z" fill="#000000" stroke="none" />
+    <path d="M 258 170 C 255 174, 255 184, 257 188 C 261 186, 263 176, 260 170 Z" fill="#000000" stroke="none" />
+
+    
+    <g id="eyes">
+      
+      <ellipse cx="250" cy="68" rx="19" ry="33" transform="rotate(14 250 68)" fill="#FFFFFF" stroke="#000000" stroke-width="7" />
+      <ellipse cx="280" cy="74" rx="18" ry="30" transform="rotate(14 280 74)" fill="#FFFFFF" stroke="#000000" stroke-width="7" />
+      
+      <ellipse cx="250" cy="68" rx="16.5" ry="30.5" transform="rotate(14 250 68)" fill="#FFFFFF" stroke="none" />
+      <ellipse cx="280" cy="74" rx="15.5" ry="27.5" transform="rotate(14 280 74)" fill="#FFFFFF" stroke="none" />
+
+      
+      <ellipse cx="253" cy="84" rx="7.5" ry="10" fill="#000000" stroke="none" />
+      <ellipse cx="270" cy="87" rx="7.5" ry="10" fill="#000000" stroke="none" />
+
+      
+      <circle cx="254" cy="87" r="2.8" fill="#FFFFFF" stroke="none" />
+      <circle cx="269" cy="89" r="2.6" fill="#FFFFFF" stroke="none" />
+    </g>
+  </g>
+</svg>

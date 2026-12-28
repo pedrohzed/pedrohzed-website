@@ -83,7 +83,10 @@ main p a:visited {
 footer {
     width: 100%;
     background-color: #1f1e1e;
-    /*border: 2px solid #fff;*/
+    padding: 20px;
+}
+footer h3 {
+    padding-bottom: 20px;
 }
 
 .devicons {

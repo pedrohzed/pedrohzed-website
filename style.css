@@ -1,12 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Lexend:wght@100..900&display=swap');
 
 * {
-    margin: 0 auto;
+    box-sizing: border-box;
+    margin: 0;
 }
 
 body {
+    display: flex;
+    flex-direction: column;
     background-color: #141212;
     color: #fff;
+    min-height: 100vh;
     font-family: "Lexend", sans-serif;
 }
 
@@ -48,6 +52,7 @@ body {
 }
 
 main {
+    flex: 1;
     padding: 16px;
 }
 
@@ -73,17 +78,44 @@ main p a:visited {
     padding-right: 16px;
 }
 
+
+footer {
+    width: 100%;
+    background-color: #1f1e1e;
+    /*border: 2px solid #fff;*/
+}
+
 .devicons {
-    padding: 20px;
-    padding-left: 6px;
-    padding-top: 6px;
-    padding-bottom: 10px;
-    display: inline-flex;
-    justify-content: space-between;
+    margin: 16px 0;
+    padding: 18px 22px 12px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
     gap: 20px;
+    width: fit-content;
+    max-width: 100%;
+    background-color: #1f1e1e; /* mesmo tom do seu header/footer */
+    border-radius: 18px;
 }
 
 .devicons img {
-    height: 64px;
+    display: block;
+    height: 56px;
     width: auto;
+    transform-origin: bottom center;
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform;
+}
+
+.devicons img:hover {
+    transform: scale(1.35) translateY(-6px);
+}
+
+.devicons img:has(+ img:hover),
+.devicons img:hover + img {
+    transform: scale(1.15) translateY(-3px);
+}
+
+.invert-icon {
+    filter: invert(1);
 }

@@ -95,8 +95,12 @@ footer {
     gap: 20px;
     width: fit-content;
     max-width: 100%;
-    background-color: #1f1e1e; /* mesmo tom do seu header/footer */
+    background-color: #1f1e1e;
     border-radius: 18px;
+    background-image:
+    linear-gradient(to right, #161b22 20%, transparent 100%),
+    radial-gradient(rgba(63, 185, 80, 0.45) 1px, transparent 1px);
+    background-size: 100% 100%, 8px 8px;
 }
 
 .devicons img {
@@ -120,3 +124,4 @@ footer {
 .invert-icon {
     filter: invert(1);
 }
+

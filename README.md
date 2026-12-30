@@ -32,7 +32,7 @@ Black background, HTML5 and pure CSS3 (Flexbox and CSS Grid, `Lexend`).
 
 ## Screenshot
 
-<img src="static/assets/screenshot.png" height="48">
+<img src="static/assets/screenshot.png" height="512">
 
 ---
 

@@ -44,7 +44,7 @@ Black background, HTML5 and pure CSS3 (Flexbox and CSS Grid, `Lexend`).
 
 ### Installation 
 
-1. Clone the repository and install dependencies:
+1. Clone the repository and Run:
 ```bash
 
 git clone https://github.com/pedrohzed/Devpaper.git

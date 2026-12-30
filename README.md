@@ -47,12 +47,10 @@ Black background, HTML5 and pure CSS3 (Flexbox and CSS Grid, `Lexend`).
 1. Clone the repository and Run:
 ```bash
 
-git clone https://github.com/pedrohzed/Devpaper.git
+git clone https://github.com/pedrohzed/pedrohzed-website.git
 cd Devpaper
 
-# Open index.html on your browser or Use Live server
-
-Open the URL printed in the terminal (usually `http://127.0.0.1:5000`).
+Open index.html on your browser or Use Live server
 
 ```
 ---

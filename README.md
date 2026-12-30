@@ -48,7 +48,7 @@ Black background, HTML5 and pure CSS3 (Flexbox and CSS Grid, `Lexend`).
 ```bash
 
 git clone https://github.com/pedrohzed/pedrohzed-website.git
-cd Devpaper
+cd pedrohzed-website
 
 Open index.html on your browser or Use Live server
 
